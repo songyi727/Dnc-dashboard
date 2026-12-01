@@ -16,7 +16,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -221,7 +221,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -340,7 +340,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -514,7 +514,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -704,7 +704,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -899,7 +899,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -1065,7 +1065,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -1256,7 +1256,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -1368,7 +1368,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -1476,7 +1476,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -1581,7 +1581,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -1776,7 +1776,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -1941,7 +1941,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -2109,7 +2109,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -2255,7 +2255,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -2308,7 +2308,8 @@ window.BLOCK_DETAIL = [
               "2026-08": 10545454.0,
               "2026-09": 10545454.0,
               "2026-10": 26363636.0,
-              "2026-11": 26363636.0
+              "2026-11": 26363636.0,
+              "2026-12": 2090910.0
             },
             "remark": ""
           }
@@ -2338,7 +2339,8 @@ window.BLOCK_DETAIL = [
           "2026-08": 10545454.0,
           "2026-09": 10545454.0,
           "2026-10": 26363636.0,
-          "2026-11": 26363636.0
+          "2026-11": 26363636.0,
+          "2026-12": 2090910.0
         }
       },
       "브이올렛": {
@@ -2481,7 +2483,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -2600,7 +2602,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -2783,7 +2785,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -2908,7 +2910,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -3076,7 +3078,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -3281,7 +3283,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -3381,7 +3383,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -3552,7 +3554,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -3730,7 +3732,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -3843,7 +3845,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -3956,7 +3958,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -4065,7 +4067,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -4176,7 +4178,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -4281,7 +4283,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -4445,7 +4447,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -4546,7 +4548,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -4671,7 +4673,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -4769,7 +4771,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -4967,7 +4969,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -5144,7 +5146,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -5311,7 +5313,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -5418,7 +5420,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -5576,7 +5578,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -5674,7 +5676,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -5867,7 +5869,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -6047,7 +6049,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -6241,7 +6243,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -6455,7 +6457,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -6553,7 +6555,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -6726,7 +6728,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -6937,7 +6939,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -7034,7 +7036,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -7137,7 +7139,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -7235,7 +7237,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -7402,7 +7404,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -7588,7 +7590,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -7697,7 +7699,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -7797,7 +7799,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -7894,7 +7896,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -7994,7 +7996,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -8197,7 +8199,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -8390,7 +8392,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -8488,7 +8490,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -8681,7 +8683,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -8846,7 +8848,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -9022,7 +9024,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -9122,7 +9124,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -9219,7 +9221,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -9318,7 +9320,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -9415,7 +9417,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -9512,7 +9514,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -9609,7 +9611,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -9706,7 +9708,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -9804,7 +9806,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -9972,7 +9974,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -10145,7 +10147,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -10367,7 +10369,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -10582,7 +10584,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -10756,7 +10758,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -10960,7 +10962,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -11153,7 +11155,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -11315,7 +11317,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -11482,7 +11484,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -11653,7 +11655,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -11764,7 +11766,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -11861,7 +11863,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -11967,7 +11969,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -12063,7 +12065,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -12159,7 +12161,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -12255,7 +12257,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -12351,7 +12353,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -12453,7 +12455,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -12549,7 +12551,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -12645,7 +12647,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -12749,7 +12751,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -12845,7 +12847,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -12941,7 +12943,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -13037,7 +13039,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -13133,7 +13135,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -13229,7 +13231,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -13329,7 +13331,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -13425,7 +13427,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -13529,7 +13531,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -13625,7 +13627,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -13755,7 +13757,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -13859,7 +13861,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -13955,7 +13957,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -14059,7 +14061,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -14185,7 +14187,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -14289,7 +14291,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -14386,7 +14388,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -14495,7 +14497,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -14680,7 +14682,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -14787,7 +14789,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -14984,7 +14986,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -15081,7 +15083,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -15179,7 +15181,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -15353,7 +15355,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -15450,7 +15452,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -15552,7 +15554,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -15604,7 +15606,8 @@ window.BLOCK_DETAIL = [
               "2026-08": 8636364.0,
               "2026-09": 6363636.0,
               "2026-10": 6363636.0,
-              "2026-11": 6363636.0
+              "2026-11": 6363636.0,
+              "2026-12": 6363636.0
             },
             "remark": ""
           }
@@ -15631,7 +15634,8 @@ window.BLOCK_DETAIL = [
           "2026-08": 8636364.0,
           "2026-09": 6363636.0,
           "2026-10": 6363636.0,
-          "2026-11": 6363636.0
+          "2026-11": 6363636.0,
+          "2026-12": 6363636.0
         }
       },
       "브이올렛": {
@@ -15793,7 +15797,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -15891,7 +15895,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -16060,7 +16064,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -16157,7 +16161,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -16253,7 +16257,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -16337,7 +16341,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -16436,7 +16440,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -16518,7 +16522,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -16614,7 +16618,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -16698,7 +16702,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -16773,7 +16777,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -16891,7 +16895,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -16973,7 +16977,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -17069,7 +17073,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -17171,7 +17175,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -17267,7 +17271,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -17363,7 +17367,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -17493,7 +17497,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -17628,7 +17632,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -17746,7 +17750,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -17777,7 +17781,8 @@ window.BLOCK_DETAIL = [
           "2024-12": 2045455.0,
           "2025-06": 2045455.0,
           "2025-12": 2045455.0,
-          "2026-06": 1227273.0
+          "2026-06": 1227273.0,
+          "2026-12": 1227273.0
         }
       },
       "브이올렛": {
@@ -17858,7 +17863,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -18014,7 +18019,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -18120,7 +18125,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -18229,7 +18234,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -18340,7 +18345,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -18465,7 +18470,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -18602,7 +18607,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -18733,7 +18738,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -18849,7 +18854,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -18987,7 +18992,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -19090,7 +19095,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -19194,7 +19199,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -19298,7 +19303,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -19448,7 +19453,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -19558,7 +19563,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -19660,7 +19665,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -19760,7 +19765,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -19889,7 +19894,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -20008,7 +20013,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -20120,7 +20125,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -20239,7 +20244,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -20348,7 +20353,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -20476,7 +20481,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -20599,7 +20604,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -20738,7 +20743,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -20883,7 +20888,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -21001,7 +21006,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -21119,7 +21124,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -21239,7 +21244,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -21403,7 +21408,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -21513,7 +21518,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -21684,7 +21689,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -21844,7 +21849,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -21947,7 +21952,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -22102,7 +22107,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -22204,7 +22209,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -22359,7 +22364,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -22461,7 +22466,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -22626,7 +22631,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -22738,7 +22743,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -22836,7 +22841,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -22940,7 +22945,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -23044,7 +23049,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -23140,7 +23145,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -23236,7 +23241,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -23332,7 +23337,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -23428,7 +23433,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -23524,7 +23529,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -23623,7 +23628,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -23731,7 +23736,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -23847,7 +23852,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -24039,7 +24044,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -24146,7 +24151,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -24243,7 +24248,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -24346,7 +24351,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -24386,7 +24391,8 @@ window.BLOCK_DETAIL = [
               "2026-04": 1227273.0,
               "2026-08": 818182.0,
               "2026-09": 818182.0,
-              "2026-10": 1022727.0
+              "2026-10": 1022727.0,
+              "2026-12": 1227273.0
             },
             "remark": ""
           }
@@ -24404,7 +24410,8 @@ window.BLOCK_DETAIL = [
           "2026-04": 1227273.0,
           "2026-08": 818182.0,
           "2026-09": 818182.0,
-          "2026-10": 1022727.0
+          "2026-10": 1022727.0,
+          "2026-12": 1227273.0
         }
       },
       "브이올렛": {
@@ -24541,7 +24548,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -24751,7 +24758,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -24874,7 +24881,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -24986,7 +24993,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -25101,7 +25108,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -25279,7 +25286,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -25448,7 +25455,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -25562,7 +25569,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -25725,7 +25732,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -25925,7 +25932,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -26041,7 +26048,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -26206,7 +26213,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -26372,7 +26379,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -26473,7 +26480,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -26587,7 +26594,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -26691,7 +26698,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -26796,7 +26803,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -27013,7 +27020,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -27188,7 +27195,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -27306,7 +27313,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -27483,7 +27490,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -27644,7 +27651,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -27745,7 +27752,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -27850,7 +27857,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -27955,7 +27962,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -28064,7 +28071,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -28161,7 +28168,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -28249,7 +28256,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -28446,7 +28453,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -28595,7 +28602,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -28692,7 +28699,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -28793,7 +28800,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -28893,7 +28900,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -29002,7 +29009,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -29123,7 +29130,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -29212,7 +29219,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -29334,7 +29341,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -29532,7 +29539,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -29679,7 +29686,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -29772,7 +29779,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -30019,7 +30026,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -30127,7 +30134,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -30265,7 +30272,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -30457,7 +30464,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -30646,7 +30653,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -30811,7 +30818,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -30988,7 +30995,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -31086,7 +31093,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -31215,7 +31222,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -31303,7 +31310,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -31419,7 +31426,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -31517,7 +31524,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -31638,7 +31645,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -31743,7 +31750,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -31932,7 +31939,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -32020,7 +32027,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -32178,7 +32185,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -32358,7 +32365,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -32450,7 +32457,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -32610,7 +32617,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -32708,7 +32715,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -32896,7 +32903,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -32997,7 +33004,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -33094,7 +33101,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -33192,7 +33199,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -33381,7 +33388,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -33595,7 +33602,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -33797,7 +33804,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -33893,7 +33900,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -33989,7 +33996,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -34085,7 +34092,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -34185,7 +34192,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -34281,7 +34288,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -34377,7 +34384,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -34473,7 +34480,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -34581,7 +34588,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -34681,7 +34688,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -34777,7 +34784,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -34877,7 +34884,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -34993,7 +35000,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 22,
+    "months_since_contract": 23,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -35062,7 +35069,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 21,
+    "months_since_contract": 22,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -35240,7 +35247,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 21,
+    "months_since_contract": 22,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -35337,7 +35344,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 21,
+    "months_since_contract": 22,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -35439,7 +35446,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 21,
+    "months_since_contract": 22,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -35658,7 +35665,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 21,
+    "months_since_contract": 22,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -35851,7 +35858,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 21,
+    "months_since_contract": 22,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -36017,7 +36024,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 21,
+    "months_since_contract": 22,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -36122,7 +36129,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 21,
+    "months_since_contract": 22,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -36301,7 +36308,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 21,
+    "months_since_contract": 22,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -36518,7 +36525,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 21,
+    "months_since_contract": 22,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -36646,7 +36653,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 21,
+    "months_since_contract": 22,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -36756,7 +36763,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 21,
+    "months_since_contract": 22,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -36849,7 +36856,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 21,
+    "months_since_contract": 22,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -36956,7 +36963,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 21,
+    "months_since_contract": 22,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -37073,7 +37080,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 21,
+    "months_since_contract": 22,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -37185,7 +37192,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 21,
+    "months_since_contract": 22,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -37371,7 +37378,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 21,
+    "months_since_contract": 22,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -37474,7 +37481,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 21,
+    "months_since_contract": 22,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -37578,7 +37585,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -37755,7 +37762,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -37941,7 +37948,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -38042,7 +38049,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -38143,7 +38150,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -38245,7 +38252,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -38334,7 +38341,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -38430,7 +38437,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -38517,7 +38524,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -38683,7 +38690,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -38786,7 +38793,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -38819,7 +38826,8 @@ window.BLOCK_DETAIL = [
             ],
             "actual_by_month": {
               "2026-09": 409091.0,
-              "2026-10": 818182.0
+              "2026-10": 818182.0,
+              "2026-12": 409091.0
             },
             "remark": ""
           }
@@ -38827,7 +38835,8 @@ window.BLOCK_DETAIL = [
         "actual_by_month": {
           "2025-11": 3181819.0,
           "2026-09": 409091.0,
-          "2026-10": 818182.0
+          "2026-10": 818182.0,
+          "2026-12": 409091.0
         }
       },
       "브이올렛": {
@@ -38949,7 +38958,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -39116,7 +39125,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -39271,7 +39280,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -39369,7 +39378,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -39534,7 +39543,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -39698,7 +39707,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -39799,7 +39808,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -39900,7 +39909,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -39997,7 +40006,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -40111,7 +40120,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -40318,7 +40327,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -40419,7 +40428,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -40525,7 +40534,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -40629,7 +40638,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -40736,7 +40745,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -40841,7 +40850,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -40949,7 +40958,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -41054,7 +41063,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -41163,7 +41172,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -41265,7 +41274,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -41363,7 +41372,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 20,
+    "months_since_contract": 21,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -41518,7 +41527,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 19,
+    "months_since_contract": 20,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -41607,7 +41616,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 19,
+    "months_since_contract": 20,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -41704,7 +41713,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 19,
+    "months_since_contract": 20,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -41801,7 +41810,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 19,
+    "months_since_contract": 20,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -41899,7 +41908,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 19,
+    "months_since_contract": 20,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -42052,7 +42061,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 19,
+    "months_since_contract": 20,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -42149,7 +42158,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 19,
+    "months_since_contract": 20,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -42252,7 +42261,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 19,
+    "months_since_contract": 20,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -42350,7 +42359,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 19,
+    "months_since_contract": 20,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -42529,7 +42538,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 19,
+    "months_since_contract": 20,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -42626,7 +42635,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 19,
+    "months_since_contract": 20,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -42722,7 +42731,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 18,
+    "months_since_contract": 19,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -42826,7 +42835,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 18,
+    "months_since_contract": 19,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -42922,7 +42931,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 18,
+    "months_since_contract": 19,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -43019,7 +43028,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 18,
+    "months_since_contract": 19,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -43117,7 +43126,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 18,
+    "months_since_contract": 19,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -43284,7 +43293,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 18,
+    "months_since_contract": 19,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -43381,7 +43390,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 18,
+    "months_since_contract": 19,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -43482,7 +43491,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 17,
+    "months_since_contract": 18,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -43591,7 +43600,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 17,
+    "months_since_contract": 18,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -43768,7 +43777,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 17,
+    "months_since_contract": 18,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -43934,7 +43943,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 17,
+    "months_since_contract": 18,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -44042,7 +44051,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 17,
+    "months_since_contract": 18,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -44198,7 +44207,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 17,
+    "months_since_contract": 18,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -44299,7 +44308,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 17,
+    "months_since_contract": 18,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -44402,7 +44411,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 17,
+    "months_since_contract": 18,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -44508,7 +44517,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 17,
+    "months_since_contract": 18,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -44665,7 +44674,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 16,
+    "months_since_contract": 17,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -44819,7 +44828,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 16,
+    "months_since_contract": 17,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -44969,7 +44978,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 16,
+    "months_since_contract": 17,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -45126,7 +45135,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 16,
+    "months_since_contract": 17,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -45227,7 +45236,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 16,
+    "months_since_contract": 17,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -45325,7 +45334,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 16,
+    "months_since_contract": 17,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -45532,7 +45541,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 16,
+    "months_since_contract": 17,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -45630,7 +45639,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 16,
+    "months_since_contract": 17,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -45807,7 +45816,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 16,
+    "months_since_contract": 17,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -45997,7 +46006,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 16,
+    "months_since_contract": 17,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -46158,7 +46167,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 16,
+    "months_since_contract": 17,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -46190,7 +46199,8 @@ window.BLOCK_DETAIL = [
             "actual_by_month": {
               "2026-09": 490909.0,
               "2026-10": 736363.0,
-              "2026-11": 1227272.0
+              "2026-11": 1227272.0,
+              "2026-12": 2272728.0
             },
             "remark": ""
           }
@@ -46198,7 +46208,8 @@ window.BLOCK_DETAIL = [
         "actual_by_month": {
           "2026-09": 490909.0,
           "2026-10": 736363.0,
-          "2026-11": 1227272.0
+          "2026-11": 1227272.0,
+          "2026-12": 2272728.0
         }
       },
       "브이올렛": {
@@ -46341,7 +46352,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 16,
+    "months_since_contract": 17,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -46502,7 +46513,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 16,
+    "months_since_contract": 17,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -46655,7 +46666,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 16,
+    "months_since_contract": 17,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -46764,7 +46775,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 16,
+    "months_since_contract": 17,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -46862,7 +46873,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 16,
+    "months_since_contract": 17,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -47024,7 +47035,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 16,
+    "months_since_contract": 17,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -47122,7 +47133,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 16,
+    "months_since_contract": 17,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -47281,7 +47292,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 16,
+    "months_since_contract": 17,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -47443,7 +47454,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 16,
+    "months_since_contract": 17,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -47599,7 +47610,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 15,
+    "months_since_contract": 16,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -47697,7 +47708,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 15,
+    "months_since_contract": 16,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -47873,7 +47884,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 15,
+    "months_since_contract": 16,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -47970,7 +47981,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 15,
+    "months_since_contract": 16,
     "remark": "재계약",
     "recalled": false,
     "groups": {
@@ -48043,7 +48054,8 @@ window.BLOCK_DETAIL = [
       "리알로": {
         "by_year": {},
         "actual_by_month": {
-          "2026-08": 9000000.0
+          "2026-08": 9000000.0,
+          "2026-12": 9000000.0
         }
       }
     }
@@ -48063,7 +48075,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 15,
+    "months_since_contract": 16,
     "remark": "재계약",
     "recalled": false,
     "groups": {
@@ -48152,7 +48164,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 15,
+    "months_since_contract": 16,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -48329,7 +48341,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 15,
+    "months_since_contract": 16,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -48542,7 +48554,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 15,
+    "months_since_contract": 16,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -48734,7 +48746,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 14,
+    "months_since_contract": 15,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -48830,7 +48842,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 14,
+    "months_since_contract": 15,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -48941,7 +48953,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 14,
+    "months_since_contract": 15,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -49039,7 +49051,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 13,
+    "months_since_contract": 14,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -49189,7 +49201,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 13,
+    "months_since_contract": 14,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -49349,7 +49361,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 13,
+    "months_since_contract": 14,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -49499,7 +49511,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 13,
+    "months_since_contract": 14,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -49649,7 +49661,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 13,
+    "months_since_contract": 14,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -49799,7 +49811,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 13,
+    "months_since_contract": 14,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -49967,7 +49979,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 13,
+    "months_since_contract": 14,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -50128,7 +50140,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 13,
+    "months_since_contract": 14,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -50288,7 +50300,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 13,
+    "months_since_contract": 14,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -50442,7 +50454,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 13,
+    "months_since_contract": 14,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -50596,7 +50608,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 13,
+    "months_since_contract": 14,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -50750,7 +50762,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 13,
+    "months_since_contract": 14,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -50904,7 +50916,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 13,
+    "months_since_contract": 14,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -51052,7 +51064,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 13,
+    "months_since_contract": 14,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -51154,7 +51166,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 12,
+    "months_since_contract": 13,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -51304,7 +51316,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 12,
+    "months_since_contract": 13,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -51458,7 +51470,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 12,
+    "months_since_contract": 13,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -51608,7 +51620,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 12,
+    "months_since_contract": 13,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -51758,7 +51770,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 12,
+    "months_since_contract": 13,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -51930,7 +51942,7 @@ window.BLOCK_DETAIL = [
       2025,
       2026
     ],
-    "months_since_contract": 12,
+    "months_since_contract": 13,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -52078,7 +52090,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2025
     ],
-    "months_since_contract": 12,
+    "months_since_contract": 13,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -52179,7 +52191,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -52275,7 +52287,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -52395,7 +52407,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -52491,7 +52503,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -52590,7 +52602,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -52729,7 +52741,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -52833,7 +52845,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -52951,7 +52963,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -53047,7 +53059,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -53162,7 +53174,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -53179,7 +53191,8 @@ window.BLOCK_DETAIL = [
               0
             ],
             "actual_by_month": {
-              "2026-06": 1227273.0
+              "2026-06": 1227273.0,
+              "2026-12": 1227273.0
             },
             "remark": ""
           }
@@ -53192,7 +53205,8 @@ window.BLOCK_DETAIL = [
           "2024-12": 2045455.0,
           "2025-06": 2045455.0,
           "2025-12": 2045455.0,
-          "2026-06": 1227273.0
+          "2026-06": 1227273.0,
+          "2026-12": 1227273.0
         }
       },
       "브이올렛": {
@@ -53271,7 +53285,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -53426,7 +53440,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -53560,7 +53574,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -53700,7 +53714,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -53811,7 +53825,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -53931,7 +53945,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -54027,7 +54041,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -54143,7 +54157,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -54247,7 +54261,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -54349,7 +54363,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -54449,7 +54463,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -54553,7 +54567,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -54649,7 +54663,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -54750,7 +54764,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -54851,7 +54865,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -54952,7 +54966,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -55053,7 +55067,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -55157,7 +55171,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -55254,7 +55268,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -55351,7 +55365,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -55452,7 +55466,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -55553,7 +55567,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -55650,7 +55664,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -55787,7 +55801,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -55910,7 +55924,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -56037,7 +56051,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -56062,7 +56076,8 @@ window.BLOCK_DETAIL = [
               "2026-08": 10545454.0,
               "2026-09": 10545454.0,
               "2026-10": 26363637.0,
-              "2026-11": 26363637.0
+              "2026-11": 26363637.0,
+              "2026-12": 15909091.0
             },
             "remark": ""
           }
@@ -56076,7 +56091,8 @@ window.BLOCK_DETAIL = [
           "2026-08": 10545454.0,
           "2026-09": 10545454.0,
           "2026-10": 26363637.0,
-          "2026-11": 26363637.0
+          "2026-11": 26363637.0,
+          "2026-12": 15909091.0
         }
       },
       "브이올렛": {
@@ -56153,7 +56169,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -56261,7 +56277,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -56365,7 +56381,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -56465,7 +56481,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -56567,7 +56583,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -56588,7 +56604,8 @@ window.BLOCK_DETAIL = [
               "2026-04": 409091.0,
               "2026-06": 409091.0,
               "2026-08": 409091.0,
-              "2026-11": 409091.0
+              "2026-11": 409091.0,
+              "2026-12": 409091.0
             },
             "remark": ""
           }
@@ -56598,7 +56615,8 @@ window.BLOCK_DETAIL = [
           "2026-04": 409091.0,
           "2026-06": 409091.0,
           "2026-08": 409091.0,
-          "2026-11": 409091.0
+          "2026-11": 409091.0,
+          "2026-12": 409091.0
         }
       },
       "브이올렛": {
@@ -56679,7 +56697,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -56791,7 +56809,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -56894,7 +56912,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -56990,7 +57008,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -57086,7 +57104,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -57182,7 +57200,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -57283,7 +57301,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -57383,7 +57401,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -57407,7 +57425,8 @@ window.BLOCK_DETAIL = [
               "2026-07": 3818182.0,
               "2026-08": 3818182.0,
               "2026-09": 5090909.0,
-              "2026-10": 6363636.0
+              "2026-10": 6363636.0,
+              "2026-12": 6363636.0
             },
             "remark": ""
           }
@@ -57420,7 +57439,8 @@ window.BLOCK_DETAIL = [
           "2026-07": 3818182.0,
           "2026-08": 3818182.0,
           "2026-09": 5090909.0,
-          "2026-10": 6363636.0
+          "2026-10": 6363636.0,
+          "2026-12": 6363636.0
         }
       },
       "브이올렛": {
@@ -57527,7 +57547,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -57657,7 +57677,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -57759,7 +57779,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -57855,7 +57875,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -57965,7 +57985,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -57991,7 +58011,8 @@ window.BLOCK_DETAIL = [
               "2026-08": 6363636.0,
               "2026-09": 6363636.0,
               "2026-10": 6363636.0,
-              "2026-11": 4181818.0
+              "2026-11": 4181818.0,
+              "2026-12": 4181818.0
             },
             "remark": ""
           }
@@ -58006,7 +58027,8 @@ window.BLOCK_DETAIL = [
           "2026-08": 6363636.0,
           "2026-09": 6363636.0,
           "2026-10": 6363636.0,
-          "2026-11": 4181818.0
+          "2026-11": 4181818.0,
+          "2026-12": 4181818.0
         }
       },
       "브이올렛": {
@@ -58103,7 +58125,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -58205,7 +58227,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -58301,7 +58323,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -58425,7 +58447,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -58530,7 +58552,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -58632,7 +58654,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -58728,7 +58750,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -58824,7 +58846,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -58958,7 +58980,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -59076,7 +59098,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -59181,7 +59203,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -59288,7 +59310,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -59420,7 +59442,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -59527,7 +59549,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -59649,7 +59671,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -59759,7 +59781,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -59865,7 +59887,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -60001,7 +60023,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -60137,7 +60159,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -60265,7 +60287,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -60380,7 +60402,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 10,
+    "months_since_contract": 11,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -60481,7 +60503,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 9,
+    "months_since_contract": 10,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -60588,7 +60610,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 9,
+    "months_since_contract": 10,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -60700,7 +60722,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 9,
+    "months_since_contract": 10,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -60800,7 +60822,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 9,
+    "months_since_contract": 10,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -60901,7 +60923,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 9,
+    "months_since_contract": 10,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -61001,7 +61023,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 8,
+    "months_since_contract": 9,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -61120,7 +61142,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 8,
+    "months_since_contract": 9,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -61217,7 +61239,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 8,
+    "months_since_contract": 9,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -61333,7 +61355,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 8,
+    "months_since_contract": 9,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -61450,7 +61472,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 8,
+    "months_since_contract": 9,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -61554,7 +61576,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 8,
+    "months_since_contract": 9,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -61668,7 +61690,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 8,
+    "months_since_contract": 9,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -61765,7 +61787,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 8,
+    "months_since_contract": 9,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -61879,7 +61901,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 8,
+    "months_since_contract": 9,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -61999,7 +62021,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -62113,7 +62135,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -62261,7 +62283,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -62382,7 +62404,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -62496,7 +62518,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -62605,7 +62627,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -62707,7 +62729,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -62803,7 +62825,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -62903,7 +62925,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -63018,7 +63040,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -63119,7 +63141,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -63220,7 +63242,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -63321,7 +63343,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -63441,7 +63463,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -63547,7 +63569,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -63675,7 +63697,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -63793,7 +63815,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -63904,7 +63926,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -64000,7 +64022,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -64096,7 +64118,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -64196,7 +64218,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -64294,7 +64316,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -64390,7 +64412,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -64494,7 +64516,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -64596,7 +64618,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -64696,7 +64718,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -64796,7 +64818,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -64895,7 +64917,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -64991,7 +65013,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -65087,7 +65109,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -65184,7 +65206,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 7,
+    "months_since_contract": 8,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -65303,7 +65325,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -65410,7 +65432,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -65524,7 +65546,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -65621,7 +65643,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -65718,7 +65740,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -65815,7 +65837,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -65916,7 +65938,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -66013,7 +66035,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -66119,7 +66141,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -66223,7 +66245,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -66319,7 +66341,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -66425,7 +66447,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -66521,7 +66543,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -66617,7 +66639,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -66713,7 +66735,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -66809,7 +66831,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -66909,7 +66931,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -67005,7 +67027,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -67101,7 +67123,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -67197,7 +67219,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -67297,7 +67319,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -67393,7 +67415,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -67489,7 +67511,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -67585,7 +67607,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -67681,7 +67703,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -67777,7 +67799,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -67873,7 +67895,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -67969,7 +67991,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -68076,7 +68098,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -68181,7 +68203,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -68278,7 +68300,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -68375,7 +68397,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -68471,7 +68493,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -68587,7 +68609,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -68704,7 +68726,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -68835,7 +68857,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -68969,7 +68991,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -69089,7 +69111,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -69175,13 +69197,15 @@ window.BLOCK_DETAIL = [
               3000000
             ],
             "actual_by_month": {
-              "2026-08": 9000000.0
+              "2026-08": 9000000.0,
+              "2026-12": 9000000.0
             },
             "remark": ""
           }
         },
         "actual_by_month": {
-          "2026-08": 9000000.0
+          "2026-08": 9000000.0,
+          "2026-12": 9000000.0
         }
       }
     }
@@ -69201,7 +69225,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 6,
+    "months_since_contract": 7,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -69326,7 +69350,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -69429,7 +69453,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -69530,7 +69554,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -69665,7 +69689,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -69764,7 +69788,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -69867,7 +69891,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -69964,7 +69988,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -70074,7 +70098,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -70175,7 +70199,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -70297,7 +70321,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -70397,7 +70421,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -70498,7 +70522,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -70598,7 +70622,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -70694,7 +70718,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -70728,11 +70752,15 @@ window.BLOCK_DETAIL = [
               0,
               0
             ],
-            "actual_by_month": {},
+            "actual_by_month": {
+              "2026-12": 409091.0
+            },
             "remark": ""
           }
         },
-        "actual_by_month": {}
+        "actual_by_month": {
+          "2026-12": 409091.0
+        }
       },
       "필러군": {
         "by_year": {
@@ -70790,7 +70818,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -70886,7 +70914,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -71015,7 +71043,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -71117,7 +71145,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -71232,7 +71260,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -71351,7 +71379,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -71471,7 +71499,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -71605,7 +71633,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -71721,7 +71749,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -71831,7 +71859,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -71941,7 +71969,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -72051,7 +72079,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -72147,7 +72175,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -72257,7 +72285,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -72371,7 +72399,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -72481,7 +72509,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -72595,7 +72623,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -72705,7 +72733,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -72823,7 +72851,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -72933,7 +72961,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -73030,7 +73058,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -73183,7 +73211,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 5,
+    "months_since_contract": 6,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -73311,7 +73339,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -73365,7 +73393,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -73419,7 +73447,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -73473,7 +73501,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -73544,7 +73572,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -73602,7 +73630,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -73657,7 +73685,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -73746,7 +73774,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -73806,7 +73834,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -73862,7 +73890,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -73918,7 +73946,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -73972,7 +74000,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -74036,7 +74064,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -74091,7 +74119,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -74165,7 +74193,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -74231,7 +74259,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -74285,7 +74313,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -74347,7 +74375,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -74402,7 +74430,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -74468,7 +74496,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -74525,7 +74553,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -74592,7 +74620,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -74646,7 +74674,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -74700,7 +74728,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -74755,7 +74783,8 @@ window.BLOCK_DETAIL = [
             "actual_by_month": {
               "2026-08": 2400000.0,
               "2026-09": 4800000.0,
-              "2026-10": 2400000.0
+              "2026-10": 2400000.0,
+              "2026-12": 2400000.0
             },
             "remark": ""
           }
@@ -74763,7 +74792,8 @@ window.BLOCK_DETAIL = [
         "actual_by_month": {
           "2026-08": 2400000.0,
           "2026-09": 4800000.0,
-          "2026-10": 2400000.0
+          "2026-10": 2400000.0,
+          "2026-12": 2400000.0
         }
       },
       "리프팅실": {
@@ -74823,7 +74853,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -74884,7 +74914,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -74938,7 +74968,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "4",
     "recalled": false,
     "groups": {
@@ -74993,7 +75023,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -75048,7 +75078,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -75110,7 +75140,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -75165,7 +75195,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -75232,7 +75262,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -75286,7 +75316,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -75344,7 +75374,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -75420,7 +75450,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -75479,7 +75509,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -75546,7 +75576,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -75600,7 +75630,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -75716,7 +75746,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -75774,7 +75804,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -75830,7 +75860,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -75892,7 +75922,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -75956,7 +75986,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -76025,7 +76055,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -76080,7 +76110,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -76147,7 +76177,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -76213,7 +76243,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -76290,7 +76320,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -76391,7 +76421,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -76445,7 +76475,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -76500,7 +76530,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -76562,7 +76592,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -76620,7 +76650,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -76675,7 +76705,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -76746,7 +76776,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -76803,7 +76833,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -76873,7 +76903,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -76928,7 +76958,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -76995,7 +77025,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -77106,7 +77136,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -77166,7 +77196,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -77248,7 +77278,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -77323,7 +77353,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -77386,7 +77416,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -77445,7 +77475,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -77499,7 +77529,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -77554,7 +77584,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -77625,7 +77655,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -77685,7 +77715,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -77739,7 +77769,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -77798,7 +77828,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -77852,7 +77882,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -77907,7 +77937,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -77967,7 +77997,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -78022,7 +78052,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -78080,7 +78110,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -78141,7 +78171,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -78196,7 +78226,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -78257,7 +78287,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -78322,7 +78352,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -78376,7 +78406,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -78431,7 +78461,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -78502,7 +78532,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -78516,7 +78546,8 @@ window.BLOCK_DETAIL = [
           "2024-12": 2045455.0,
           "2025-06": 2045455.0,
           "2025-12": 2045455.0,
-          "2026-06": 1227273.0
+          "2026-06": 1227273.0,
+          "2026-12": 1227273.0
         }
       },
       "브이올렛": {
@@ -78568,7 +78599,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -78623,7 +78654,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -78678,7 +78709,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -78733,7 +78764,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -78787,7 +78818,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -78842,7 +78873,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -78899,7 +78930,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -78953,7 +78984,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -79024,7 +79055,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -79078,7 +79109,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -79156,7 +79187,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -79210,7 +79241,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -79271,7 +79302,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -79326,7 +79357,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -79380,7 +79411,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -79442,7 +79473,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -79496,7 +79527,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -79550,7 +79581,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -79605,7 +79636,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -79670,7 +79701,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -79724,7 +79755,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -79779,7 +79810,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -79838,7 +79869,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -79893,7 +79924,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -79970,7 +80001,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -80024,7 +80055,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -80079,7 +80110,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -80144,7 +80175,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -80199,7 +80230,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -80254,7 +80285,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -80309,7 +80340,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -80377,7 +80408,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -80450,7 +80481,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -80511,7 +80542,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -80566,7 +80597,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -80632,7 +80663,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -80687,7 +80718,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -80742,7 +80773,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -80797,7 +80828,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -80856,7 +80887,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -80911,7 +80942,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -80977,7 +81008,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -81032,7 +81063,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -81092,7 +81123,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -81147,7 +81178,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -81202,7 +81233,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -81257,7 +81288,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -81312,7 +81343,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -81367,7 +81398,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -81426,7 +81457,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -81481,7 +81512,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -81536,7 +81567,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -81599,7 +81630,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -81653,7 +81684,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -81711,7 +81742,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -81823,7 +81854,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -81933,7 +81964,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -82029,7 +82060,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -82125,7 +82156,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -82221,7 +82252,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -82317,7 +82348,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -82413,7 +82444,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -82509,7 +82540,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -82605,7 +82636,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -82703,7 +82734,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -82799,7 +82830,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -82895,7 +82926,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -83007,7 +83038,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -83103,7 +83134,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -83199,7 +83230,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -83299,7 +83330,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -83395,7 +83426,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -83491,7 +83522,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -83602,7 +83633,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -83706,7 +83737,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -83803,7 +83834,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -83912,7 +83943,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 4,
+    "months_since_contract": 5,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -84013,7 +84044,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -84120,7 +84151,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -84227,7 +84258,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -84331,7 +84362,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -84449,7 +84480,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -84559,7 +84590,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -84576,13 +84607,15 @@ window.BLOCK_DETAIL = [
               4000000
             ],
             "actual_by_month": {
-              "2026-09": 3181819.0
+              "2026-09": 3181819.0,
+              "2026-12": 3181819.0
             },
             "remark": ""
           }
         },
         "actual_by_month": {
-          "2026-09": 3181819.0
+          "2026-09": 3181819.0,
+          "2026-12": 3181819.0
         }
       },
       "브이올렛": {
@@ -84673,7 +84706,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -84783,7 +84816,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -84899,7 +84932,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -85017,7 +85050,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -85113,7 +85146,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -85223,7 +85256,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -85277,7 +85310,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -85336,7 +85369,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -85443,7 +85476,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -85539,7 +85572,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -85597,7 +85630,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -85725,7 +85758,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -85840,7 +85873,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -85941,7 +85974,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -86053,7 +86086,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -86108,7 +86141,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -86229,7 +86262,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -86340,7 +86373,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -86454,7 +86487,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -86569,7 +86602,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -86684,7 +86717,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -86803,7 +86836,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 3,
+    "months_since_contract": 4,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -86918,7 +86951,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 2,
+    "months_since_contract": 3,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -87029,7 +87062,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 2,
+    "months_since_contract": 3,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -87087,7 +87120,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 2,
+    "months_since_contract": 3,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -87141,7 +87174,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 2,
+    "months_since_contract": 3,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -87251,7 +87284,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 2,
+    "months_since_contract": 3,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -87361,7 +87394,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 2,
+    "months_since_contract": 3,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -87471,7 +87504,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 2,
+    "months_since_contract": 3,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -87582,7 +87615,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 2,
+    "months_since_contract": 3,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -87704,7 +87737,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 2,
+    "months_since_contract": 3,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -87814,7 +87847,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 2,
+    "months_since_contract": 3,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -87932,7 +87965,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 2,
+    "months_since_contract": 3,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -88056,7 +88089,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 2,
+    "months_since_contract": 3,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -88167,7 +88200,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 2,
+    "months_since_contract": 3,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -88232,7 +88265,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 2,
+    "months_since_contract": 3,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -88361,7 +88394,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 2,
+    "months_since_contract": 3,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -88476,7 +88509,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -88531,7 +88564,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -88614,7 +88647,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -88725,7 +88758,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -88841,7 +88874,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -88952,7 +88985,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -89063,7 +89096,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -89178,7 +89211,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -89257,13 +89290,15 @@ window.BLOCK_DETAIL = [
               10000000
             ],
             "actual_by_month": {
-              "2026-10": 2581818.0
+              "2026-10": 2581818.0,
+              "2026-12": 436364.0
             },
             "remark": ""
           }
         },
         "actual_by_month": {
-          "2026-10": 2581818.0
+          "2026-10": 2581818.0,
+          "2026-12": 436364.0
         }
       },
       "리알로": {
@@ -89305,7 +89340,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -89425,7 +89460,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -89545,7 +89580,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -89655,7 +89690,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -89765,7 +89800,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -89896,7 +89931,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -90006,7 +90041,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -90131,7 +90166,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -90241,7 +90276,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -90351,7 +90386,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -90475,7 +90510,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -90589,7 +90624,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -90711,7 +90746,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -90821,7 +90856,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -90935,7 +90970,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -91054,7 +91089,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -91164,7 +91199,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -91278,7 +91313,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -91392,7 +91427,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -91509,7 +91544,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -91619,7 +91654,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -91729,7 +91764,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -91811,7 +91846,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -91928,7 +91963,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -92038,7 +92073,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -92156,7 +92191,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -92266,7 +92301,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -92376,7 +92411,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -92488,7 +92523,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -92598,7 +92633,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -92708,7 +92743,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -92776,7 +92811,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -92886,7 +92921,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -92996,7 +93031,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -93092,7 +93127,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -93202,7 +93237,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -93312,7 +93347,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -93422,7 +93457,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -93518,7 +93553,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -93634,7 +93669,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -93740,7 +93775,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -93850,7 +93885,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -93964,7 +93999,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -94106,7 +94141,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -94235,7 +94270,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -94345,7 +94380,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -94466,7 +94501,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -94594,7 +94629,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -94707,7 +94742,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -94817,7 +94852,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -94938,7 +94973,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -95049,7 +95084,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -95160,7 +95195,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -95280,7 +95315,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -95391,7 +95426,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -95512,7 +95547,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -95627,7 +95662,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -95752,7 +95787,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -95863,7 +95898,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -95974,7 +96009,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -96088,7 +96123,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -96198,7 +96233,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -96308,7 +96343,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -96362,7 +96397,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -96416,7 +96451,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -96476,7 +96511,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -96530,7 +96565,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -96584,7 +96619,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -96638,7 +96673,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -96698,7 +96733,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -96808,7 +96843,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 1,
+    "months_since_contract": 2,
     "remark": "회수",
     "recalled": true,
     "groups": {
@@ -96943,7 +96978,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -97057,7 +97092,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -97171,7 +97206,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -97229,7 +97264,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -97339,7 +97374,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -97393,7 +97428,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -97503,7 +97538,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -97557,7 +97592,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -97667,7 +97702,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -97721,7 +97756,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -97836,7 +97871,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -97892,11 +97927,15 @@ window.BLOCK_DETAIL = [
               3000000,
               3000000
             ],
-            "actual_by_month": {},
+            "actual_by_month": {
+              "2026-12": 1100000.0
+            },
             "remark": ""
           }
         },
-        "actual_by_month": {}
+        "actual_by_month": {
+          "2026-12": 1100000.0
+        }
       },
       "리프팅실": {
         "by_year": {
@@ -97951,7 +97990,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -98061,7 +98100,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -98175,7 +98214,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -98285,7 +98324,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -98395,7 +98434,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -98505,7 +98544,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -98620,7 +98659,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -98745,7 +98784,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -98855,7 +98894,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -98969,7 +99008,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -99079,7 +99118,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -99189,7 +99228,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -99299,7 +99338,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -99353,7 +99392,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -99408,7 +99447,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -99523,7 +99562,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -99642,7 +99681,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -99743,7 +99782,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -99857,7 +99896,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -99967,7 +100006,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -100078,7 +100117,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -100133,7 +100172,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -100191,7 +100230,7 @@ window.BLOCK_DETAIL = [
     "client_contract_years": [
       2026
     ],
-    "months_since_contract": 0,
+    "months_since_contract": 1,
     "remark": "",
     "recalled": false,
     "groups": {
@@ -100544,15 +100583,15 @@ window.COMPANY_INFO = {
 };
 window.BLOCK_META = {
   "current_year": 2026,
-  "current_month": "2026-11",
+  "current_month": "2026-12",
   "recent_months": [
-    "2026-08",
     "2026-09",
     "2026-10",
-    "2026-11"
+    "2026-11",
+    "2026-12"
   ],
-  "generated_at": "2026-11-30 19:13",
-  "latest_sales_date": "2026-11-30"
+  "generated_at": "2026-12-01 15:41",
+  "latest_sales_date": "2026-12-01"
 };
 window.TEAM_MEMBERS = {
   "RPM1팀": [
