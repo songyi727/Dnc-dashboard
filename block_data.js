@@ -3276,7 +3276,7 @@ window.BLOCK_DETAIL = [
       2026
     ],
     "team": "담당자 전체",
-    "rep": "홍원의",
+    "rep": "전지원",
     "name": "멜로우피부과(청담)",
     "biz": 8562202155,
     "contract_date": "2025-01-01",
@@ -16057,7 +16057,7 @@ window.BLOCK_DETAIL = [
       2026
     ],
     "team": "담당자 전체",
-    "rep": "홍원의",
+    "rep": "전지원",
     "name": "디온의원선릉점",
     "biz": 8040803079,
     "contract_date": "2025-01-01",
@@ -37371,7 +37371,7 @@ window.BLOCK_DETAIL = [
       2025
     ],
     "team": "담당자 전체",
-    "rep": "홍원의",
+    "rep": "전지원",
     "name": "원셀메디의원",
     "biz": 1265500753,
     "contract_date": "2025-02-01",
@@ -73336,7 +73336,7 @@ window.BLOCK_DETAIL = [
       2026
     ],
     "team": "담당자 전체",
-    "rep": "홍원의",
+    "rep": "전지원",
     "name": "오운의원 삼성점",
     "biz": 1011664220,
     "contract_date": "2026-07-01",
@@ -74256,7 +74256,7 @@ window.BLOCK_DETAIL = [
       2026
     ],
     "team": "담당자 전체",
-    "rep": "홍원의",
+    "rep": "전지원",
     "name": "제이드의원",
     "biz": 1911401340,
     "contract_date": "2026-07-01",
@@ -77526,7 +77526,7 @@ window.BLOCK_DETAIL = [
       2026
     ],
     "team": "담당자 전체",
-    "rep": "박기주",
+    "rep": "전지원",
     "name": "세이지의원",
     "biz": 5090651691,
     "contract_date": "2026-07-01",
@@ -77581,7 +77581,7 @@ window.BLOCK_DETAIL = [
       2026
     ],
     "team": "담당자 전체",
-    "rep": "홍원의",
+    "rep": "전지원",
     "name": "유앤아이의원선릉",
     "biz": 5091129359,
     "contract_date": "2026-07-01",
@@ -77879,7 +77879,7 @@ window.BLOCK_DETAIL = [
       2026
     ],
     "team": "담당자 전체",
-    "rep": "홍원의",
+    "rep": "전지원",
     "name": "오셀 청담의원",
     "biz": 5435201238,
     "contract_date": "2026-07-01",
@@ -86714,7 +86714,7 @@ window.BLOCK_DETAIL = [
       2026
     ],
     "team": "담당자 전체",
-    "rep": "홍원의",
+    "rep": "전지원",
     "name": "원셀의원",
     "biz": 1265500753,
     "contract_date": "2026-08-01",
@@ -100594,7 +100594,7 @@ window.BLOCK_META = {
     "2026-11",
     "2026-12"
   ],
-  "generated_at": "2026-12-02 08:37",
+  "generated_at": "2026-12-02 15:43",
   "latest_sales_date": "2026-12-01"
 };
 window.TEAM_MEMBERS = {
