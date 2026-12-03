@@ -3573,9 +3573,10 @@ function calcClientStatus(cy, cm, useItemFilter){
   return results;
 }
 // 직전 3개월 + 직3평균 계산
-function calcTrend3(cy, cm, item, useItemFilter){
+function calcTrend3(cy, cm, item, useItemFilter){ return calcTrendN(cy,cm,item,useItemFilter,3); }
+function calcTrendN(cy, cm, item, useItemFilter, n){
   const months=[];
-  for(let i=3;i>=0;i--){let m=cm-i,y=cy;if(m<=0){m+=12;y--;}months.push({y,m});}
+  for(let i=n;i>=0;i--){let m=cm-i,y=cy;if(m<=0){m+=12;y--;}months.push({y,m});}
   // 전체 선택 시 사업자번호 기준 유니크, 품목 선택 시 사업자번호+품목 기준
   const keyFn = useItemFilter ? (r=>ncKey(r)) : (r=>r._biz||'');
   return months.map(({y,m})=>{
@@ -3599,9 +3600,65 @@ function calcTrend3(cy, cm, item, useItemFilter){
   });
 }
 
+let ncTrendN=3, ncTrendCy=null, ncTrendCm=null;
+function ncTrendTitleText(n){ return n==='g'?'신규/기존/이탈 거래처 월별 추이 (최근 12개월)':`신규/기존/이탈 거래처 직전 ${n}개월 추이`; }
+function ncDrawTrendChart(){
+  const cv=document.getElementById('ncTrendChart'); if(!cv||ncTrendCy===null) return;
+  const tr=calcTrendN(ncTrendCy,ncTrendCm,null,false,11); // 12개월, 사업자번호 유니크 기준
+  const labels=tr.map(({y,m})=>`${y}년 ${m}월`);
+  const ds=[];
+  if(selStatus.has('new')) ds.push({label:'신규',data:tr.map(r=>r.newCnt),borderColor:'#1D9E75',backgroundColor:'rgba(29,158,117,0.08)',fill:true,tension:0.3,pointRadius:3,borderWidth:2});
+  if(selStatus.has('exist')) ds.push({label:'기존',data:tr.map(r=>r.existCnt),borderColor:'#3266ad',backgroundColor:'rgba(50,102,173,0.05)',fill:false,tension:0.3,pointRadius:3,borderWidth:2});
+  if(selStatus.has('lost')) ds.push({label:'이탈',data:tr.map(r=>r.lostCnt),borderColor:'#E24B4A',backgroundColor:'rgba(226,75,74,0.08)',fill:true,tension:0.3,pointRadius:3,borderWidth:2});
+  if(CH['ncTrendChart']) CH['ncTrendChart'].destroy();
+  CH['ncTrendChart']=new Chart(cv,{type:'line',data:{labels,datasets:ds},options:{responsive:true,maintainAspectRatio:false,
+    plugins:{legend:{position:'bottom',labels:{font:{size:11},boxWidth:12}}},
+    scales:{x:{grid:{display:false},ticks:{font:{size:9},maxRotation:35,autoSkip:false}},y:{grid:{color:'rgba(128,128,128,0.08)'},ticks:{font:{size:10},callback:v=>v+'개처'},min:0}}}});
+}
+function ncTrendBodyHtml(cy,cm,n){
+  if(n==='g') return '<div style="position:relative;height:220px"><canvas id="ncTrendChart"></canvas></div>';
+  const tr=calcTrendN(cy,cm,null,false,n); // 항상 사업자번호 유니크 기준
+  const past=tr.slice(0,n), cur=tr[n], prev=tr[n-1];
+  const fs=n===12?'11':'12', pad=n===12?'6px 5px':'8px';
+  const hd=({y,m})=>n===12?`${y%100}.${m}월`:`${y}년 ${m}월`;
+  const rows=[{label:'신규처',color:'#1D9E75',key:'newCnt'},{label:'기존처',color:'#3266ad',key:'existCnt'},{label:'이탈처',color:'#E24B4A',key:'lostCnt'}];
+  const th=`padding:${pad};text-align:center;white-space:nowrap`;
+  return `<table style="width:100%;border-collapse:collapse;font-size:${fs}px">
+    <thead><tr style="background:#f5f5f3">
+      <th style="padding:${pad};text-align:left;white-space:nowrap">구분</th>
+      ${past.map(r=>`<th style="${th}">${hd(r)}</th>`).join('')}
+      <th style="${th}">직${n}평균</th>
+      <th style="${th};color:#1a3a6b">당월 (${cm}월)</th>
+      <th style="${th}">전월대비</th>
+      <th style="${th}">직${n}평균대비</th>
+    </tr></thead><tbody>${rows.map(({label,color,key})=>{
+      const c=cur[key], pv=prev[key], avg=past.reduce((t,r)=>t+r[key],0)/n;
+      const md=c-pv, ad=c-avg, mC=md>=0?'#1D9E75':'#E24B4A', aC=ad>=0?'#1D9E75':'#E24B4A';
+      const td=`padding:${pad};text-align:center;white-space:nowrap`;
+      return `<tr>
+        <td style="padding:${pad};font-weight:600;color:${color};white-space:nowrap">${label}</td>
+        ${past.map(r=>`<td style="${td};color:#888">${r[key]}${n===12?'':'개처'}</td>`).join('')}
+        <td style="${td};color:#888">${avg.toFixed(1)}${n===12?'':'개처'}</td>
+        <td style="${td};font-weight:700;font-size:${n===12?13:14}px;color:${color}">${c}개처</td>
+        <td style="${td};color:${mC};font-weight:500">${md>0?'+':''}${md}개처</td>
+        <td style="${td};color:${aC};font-weight:500">${ad>=0?'+':''}${ad.toFixed(1)}개처</td>
+      </tr>`;}).join('')}</tbody></table>${n===12?'<div style="font-size:10px;color:#aaa;margin-top:6px">※ 월별 거래처 수는 개처 단위 (당월·증감 열만 단위 표기)</div>':''}`;
+}
+function ncSetTrend(n){
+  ncTrendN=n;
+  const box=document.getElementById('ncTrendBox'); if(!box||ncTrendCy===null) return;
+  if(CH['ncTrendChart']){CH['ncTrendChart'].destroy();CH['ncTrendChart']=null;}
+  box.innerHTML=ncTrendBodyHtml(ncTrendCy,ncTrendCm,n);
+  const t=document.getElementById('ncTrendTitle'); if(t) t.firstChild.textContent=ncTrendTitleText(n)+' ';
+  document.getElementById('ncTrBtn3').classList.toggle('on',n===3);
+  document.getElementById('ncTrBtn12').classList.toggle('on',n===12);
+  document.getElementById('ncTrBtnG').classList.toggle('on',n==='g');
+  if(n==='g') ncDrawTrendChart();
+}
 function renderNewClientPage(){
   const cy = ncY==='all'?Math.max(...Object.keys(mxMo).map(Number)):parseInt(ncY);
   const cm = ncM==='all'?(mxMo[cy]||12):parseInt(ncM);
+  ncTrendCy=cy; ncTrendCm=cm;
 
   const statusData = calcClientStatus(cy, cm); // 품목별 표용 (전체 품목)
   const statusDataFiltered = calcClientStatusFiltered(cy, cm); // 상세목록/AI요약용 (품목 필터 적용)
@@ -3702,57 +3759,19 @@ function renderNewClientPage(){
     ${lostItem&&lostItem.lostCnt>0?`<div class="ai-alert" style="margin-top:0">⚠️ 이탈 주의: <b>${lostItem.item}</b> — ${lostItem.lostCnt}개처 이탈. 재영업이 필요합니다.</div>`:''}
   </div>
 
-  <!-- ② 신규/기존/이탈 선그래프 -->
+  <!-- ② 직전 3개월/12개월 추이 (사업자번호 기준, 투버튼 전환) -->
   <div class="card" style="margin-bottom:10px">
-    <div class="card-title">신규/기존/이탈 거래처 월별 추이 <span style="font-size:10px;font-weight:400;color:#888">— 최근 12개월</span></div>
-    <div style="position:relative;height:220px"><canvas id="ncChart"></canvas></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:8px">
+      <div class="card-title" style="margin:0" id="ncTrendTitle">${ncTrendTitleText(ncTrendN)} <span style="font-size:10px;font-weight:400;color:#888">— 사업자번호 기준</span></div>
+      <span class="v1-tg"><button type="button" id="ncTrBtn3" class="${ncTrendN===3?'on':''}" onclick="ncSetTrend(3)">3개월</button><button type="button" id="ncTrBtn12" class="${ncTrendN===12?'on':''}" onclick="ncSetTrend(12)">12개월</button><button type="button" id="ncTrBtnG" class="${ncTrendN==='g'?'on':''}" onclick="ncSetTrend('g')">그래프</button></span>
+    </div>
+    <div id="ncTrendBox" style="overflow-x:auto">${ncTrendBodyHtml(cy,cm,ncTrendN)}</div>
   </div>
 
-  <!-- ③ 직전 3개월 추이 -->
+  <!-- ③ 신규/기존/이탈 선그래프 (품목 기준) -->
   <div class="card" style="margin-bottom:10px">
-    <div class="card-title">신규/기존/이탈 거래처 직전 3개월 추이</div>
-    <table style="width:100%;border-collapse:collapse;font-size:12px">
-      <thead>
-        <tr style="background:#f5f5f3">
-          <th style="padding:8px;text-align:left">구분</th>
-          ${trend3.slice(0,3).map(({y,m})=>`<th style="padding:8px;text-align:center">${y}년 ${m}월</th>`).join('')}
-          <th style="padding:8px;text-align:center">직3평균</th>
-          <th style="padding:8px;text-align:center;color:#1a3a6b">당월 (${cm}월)</th>
-          <th style="padding:8px;text-align:center">전월대비</th>
-          <th style="padding:8px;text-align:center">직3평균대비</th>
-        </tr>
-      </thead>
-      <tbody>
-        ${(()=>{
-          const rows3 = [
-            {label:'신규처', color:'#1D9E75', key:'newCnt'},
-            {label:'기존처', color:'#3266ad', key:'existCnt'},
-            {label:'이탈처', color:'#E24B4A', key:'lostCnt'}
-          ];
-          const avg3exist = trend3.slice(0,3).reduce((s,r)=>s+r.existCnt,0)/3;
-          const avg3lost  = trend3.slice(0,3).reduce((s,r)=>s+r.lostCnt,0)/3;
-          const avgs = {newCnt:avg3, existCnt:avg3exist, lostCnt:avg3lost};
-          const prevTrend2 = trend3[2];
-          return rows3.map(({label,color,key})=>{
-            const cur = curTrend[key];
-            const prev = prevTrend2[key];
-            const avg = avgs[key];
-            const mDiff = cur-prev;
-            const aDiff = cur-avg;
-            const mC = mDiff>=0?'#1D9E75':'#E24B4A';
-            const aC = aDiff>=0?'#1D9E75':'#E24B4A';
-            return `<tr>
-              <td style="padding:8px;font-weight:600;color:${color}">${label}</td>
-              ${trend3.slice(0,3).map(r=>`<td style="padding:8px;text-align:center;color:#888">${r[key]}개처</td>`).join('')}
-              <td style="padding:8px;text-align:center;color:#888">${avg.toFixed(1)}개처</td>
-              <td style="padding:8px;text-align:center;font-weight:700;font-size:14px;color:${color}">${cur}개처</td>
-              <td style="padding:8px;text-align:center;color:${mC};font-weight:500">${mDiff>0?'+':''}${mDiff}개처</td>
-              <td style="padding:8px;text-align:center;color:${aC};font-weight:500">${aDiff>=0?'+':''}${aDiff.toFixed(1)}개처</td>
-            </tr>`;
-          }).join('');
-        })()}
-      </tbody>
-    </table>
+    <div class="card-title">신규/기존/이탈 거래처 월별 추이 <span style="font-size:10px;font-weight:400;color:#888">— 최근 12개월 · 품목 기준</span></div>
+    <div style="position:relative;height:220px"><canvas id="ncChart"></canvas></div>
   </div>
 
   <!-- ④ 품목별 신규/기존/이탈 표 -->
@@ -3844,6 +3863,7 @@ function renderNewClientPage(){
         y:{grid:{color:'rgba(128,128,128,0.08)'},ticks:{font:{size:10},callback:v=>v+'개처'},min:0}
       }}
   });
+  if(ncTrendN==='g') ncDrawTrendChart();
   rPersonStatus(cy, cm);
 }
 function ncApply(){
