@@ -100696,7 +100696,7 @@ window.BLOCK_META = {
     "2026-11",
     "2026-12"
   ],
-  "generated_at": "2026-12-09 08:29",
+  "generated_at": "2026-12-09 13:12",
   "latest_sales_date": "2026-12-08"
 };
 window.TEAM_MEMBERS = {
