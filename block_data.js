@@ -10826,7 +10826,7 @@ window.BLOCK_DETAIL = [
               "2026-09": 10545454.0,
               "2026-10": 10454546.0,
               "2026-11": 10454546.0,
-              "2026-12": 6363636.0
+              "2026-12": 15909091.0
             },
             "remark": ""
           }
@@ -10853,7 +10853,7 @@ window.BLOCK_DETAIL = [
           "2026-09": 10545454.0,
           "2026-10": 10454546.0,
           "2026-11": 10454546.0,
-          "2026-12": 6363636.0
+          "2026-12": 15909091.0
         }
       },
       "브이올렛": {
@@ -23333,7 +23333,9 @@ window.BLOCK_DETAIL = [
             "remark": "회수"
           }
         },
-        "actual_by_month": {}
+        "actual_by_month": {
+          "2026-12": 0.0
+        }
       },
       "리프팅실": {
         "by_year": {
@@ -23355,7 +23357,9 @@ window.BLOCK_DETAIL = [
       },
       "리알로": {
         "by_year": {},
-        "actual_by_month": {}
+        "actual_by_month": {
+          "2026-12": 0.0
+        }
       }
     }
   },
@@ -35711,7 +35715,7 @@ window.BLOCK_DETAIL = [
     ],
     "team": "담당자 전체",
     "rep": "송진영",
-    "name": "바노바기의원(부산)",
+    "name": "바노바기의원(부산점)",
     "biz": 1980502561,
     "contract_date": "2025-02-01",
     "client_contract_years": [
@@ -35890,7 +35894,21 @@ window.BLOCK_DETAIL = [
         }
       },
       "리알로": {
-        "by_year": {},
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              8000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
         "actual_by_month": {}
       }
     }
@@ -50218,8 +50236,8 @@ window.BLOCK_DETAIL = [
       2026
     ],
     "months_since_contract": 14,
-    "remark": "",
-    "recalled": false,
+    "remark": "회수",
+    "recalled": true,
     "groups": {
       "나보타": {
         "by_year": {
@@ -50239,7 +50257,7 @@ window.BLOCK_DETAIL = [
           "2026": {
             "contracted": true,
             "contract_date": "2026-01-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-07-31",
             "mbo_q": [
               0,
               4000000,
@@ -50247,7 +50265,7 @@ window.BLOCK_DETAIL = [
               2000000
             ],
             "actual_by_month": {},
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {}
@@ -50270,7 +50288,7 @@ window.BLOCK_DETAIL = [
           "2026": {
             "contracted": true,
             "contract_date": "2026-01-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-07-31",
             "mbo_q": [
               2000000,
               0,
@@ -50278,7 +50296,7 @@ window.BLOCK_DETAIL = [
               2000000
             ],
             "actual_by_month": {},
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {}
@@ -50301,7 +50319,7 @@ window.BLOCK_DETAIL = [
           "2026": {
             "contracted": true,
             "contract_date": "2026-01-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-07-31",
             "mbo_q": [
               0,
               2000000,
@@ -50311,7 +50329,7 @@ window.BLOCK_DETAIL = [
             "actual_by_month": {
               "2026-03": 0.0
             },
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {
@@ -50336,7 +50354,7 @@ window.BLOCK_DETAIL = [
           "2026": {
             "contracted": true,
             "contract_date": "2026-01-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-07-31",
             "mbo_q": [
               0,
               1000000,
@@ -50347,7 +50365,7 @@ window.BLOCK_DETAIL = [
               "2026-08": 818182.0,
               "2026-09": 545455.0
             },
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {
@@ -54234,7 +54252,7 @@ window.BLOCK_DETAIL = [
     ],
     "team": "담당자 전체",
     "rep": "송진영",
-    "name": "신비성형외과",
+    "name": "\t신비성형외과",
     "biz": 8610401697,
     "contract_date": "2026-01-01",
     "client_contract_years": [
@@ -54327,7 +54345,21 @@ window.BLOCK_DETAIL = [
         }
       },
       "리알로": {
-        "by_year": {},
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              3000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
         "actual_by_month": {}
       }
     }
@@ -58624,7 +58656,21 @@ window.BLOCK_DETAIL = [
         "actual_by_month": {}
       },
       "리알로": {
-        "by_year": {},
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              3000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
         "actual_by_month": {}
       }
     }
@@ -58637,7 +58683,7 @@ window.BLOCK_DETAIL = [
     ],
     "team": "담당자 전체",
     "rep": "이상직",
-    "name": "나의계절의원(울산)",
+    "name": "나의계절의원 울산",
     "biz": 6183711662,
     "contract_date": "2026-01-01",
     "client_contract_years": [
@@ -58726,7 +58772,21 @@ window.BLOCK_DETAIL = [
         "actual_by_month": {}
       },
       "리알로": {
-        "by_year": {},
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              2500000.0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
         "actual_by_month": {}
       }
     }
@@ -59277,7 +59337,21 @@ window.BLOCK_DETAIL = [
         "actual_by_month": {}
       },
       "리알로": {
-        "by_year": {},
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              2500000.0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
         "actual_by_month": {}
       }
     }
@@ -59386,7 +59460,21 @@ window.BLOCK_DETAIL = [
         "actual_by_month": {}
       },
       "리알로": {
-        "by_year": {},
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              3000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
         "actual_by_month": {}
       }
     }
@@ -59965,7 +60053,21 @@ window.BLOCK_DETAIL = [
         "actual_by_month": {}
       },
       "리알로": {
-        "by_year": {},
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              3000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
         "actual_by_month": {}
       }
     }
@@ -60691,8 +60793,26 @@ window.BLOCK_DETAIL = [
         "actual_by_month": {}
       },
       "리알로": {
-        "by_year": {},
-        "actual_by_month": {}
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              3000000
+            ],
+            "actual_by_month": {
+              "2026-12": 0.0
+            },
+            "remark": ""
+          }
+        },
+        "actual_by_month": {
+          "2026-12": 0.0
+        }
       }
     }
   },
@@ -61553,7 +61673,21 @@ window.BLOCK_DETAIL = [
         }
       },
       "리알로": {
-        "by_year": {},
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              6000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
         "actual_by_month": {}
       }
     }
@@ -62819,7 +62953,21 @@ window.BLOCK_DETAIL = [
         "actual_by_month": {}
       },
       "리알로": {
-        "by_year": {},
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              8000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
         "actual_by_month": {}
       }
     }
@@ -65125,15 +65273,15 @@ window.BLOCK_DETAIL = [
       2026
     ],
     "months_since_contract": 8,
-    "remark": "",
-    "recalled": false,
+    "remark": "회수",
+    "recalled": true,
     "groups": {
       "나보타": {
         "by_year": {
           "2026": {
             "contracted": true,
             "contract_date": "2026-04-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-11-30",
             "mbo_q": [
               500000.0,
               1000000,
@@ -65141,7 +65289,7 @@ window.BLOCK_DETAIL = [
               2000000
             ],
             "actual_by_month": {},
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {}
@@ -65151,7 +65299,7 @@ window.BLOCK_DETAIL = [
           "2026": {
             "contracted": true,
             "contract_date": "2026-04-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-11-30",
             "mbo_q": [
               500000.0,
               500000.0,
@@ -65159,7 +65307,7 @@ window.BLOCK_DETAIL = [
               1500000.0
             ],
             "actual_by_month": {},
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {}
@@ -65169,7 +65317,7 @@ window.BLOCK_DETAIL = [
           "2026": {
             "contracted": true,
             "contract_date": "2026-04-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-11-30",
             "mbo_q": [
               500000.0,
               1000000,
@@ -65177,7 +65325,7 @@ window.BLOCK_DETAIL = [
               1500000.0
             ],
             "actual_by_month": {},
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {}
@@ -65187,7 +65335,7 @@ window.BLOCK_DETAIL = [
           "2026": {
             "contracted": true,
             "contract_date": "2026-04-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-11-30",
             "mbo_q": [
               500000.0,
               500000.0,
@@ -65195,7 +65343,7 @@ window.BLOCK_DETAIL = [
               1000000
             ],
             "actual_by_month": {},
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {}
@@ -67145,15 +67293,15 @@ window.BLOCK_DETAIL = [
       2026
     ],
     "months_since_contract": 7,
-    "remark": "",
-    "recalled": false,
+    "remark": "회수",
+    "recalled": true,
     "groups": {
       "나보타": {
         "by_year": {
           "2026": {
             "contracted": true,
             "contract_date": "2026-05-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-11-30",
             "mbo_q": [
               0,
               0,
@@ -67161,7 +67309,7 @@ window.BLOCK_DETAIL = [
               0
             ],
             "actual_by_month": {},
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {}
@@ -67171,7 +67319,7 @@ window.BLOCK_DETAIL = [
           "2026": {
             "contracted": true,
             "contract_date": "2026-05-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-11-30",
             "mbo_q": [
               0,
               2000000,
@@ -67179,7 +67327,7 @@ window.BLOCK_DETAIL = [
               4500000.0
             ],
             "actual_by_month": {},
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {}
@@ -67189,7 +67337,7 @@ window.BLOCK_DETAIL = [
           "2026": {
             "contracted": true,
             "contract_date": "2026-05-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-11-30",
             "mbo_q": [
               0,
               0,
@@ -67197,7 +67345,7 @@ window.BLOCK_DETAIL = [
               0
             ],
             "actual_by_month": {},
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {}
@@ -67207,7 +67355,7 @@ window.BLOCK_DETAIL = [
           "2026": {
             "contracted": true,
             "contract_date": "2026-05-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-11-30",
             "mbo_q": [
               0,
               3000000,
@@ -67215,7 +67363,7 @@ window.BLOCK_DETAIL = [
               7500000.0
             ],
             "actual_by_month": {},
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {}
@@ -67241,15 +67389,15 @@ window.BLOCK_DETAIL = [
       2026
     ],
     "months_since_contract": 7,
-    "remark": "",
-    "recalled": false,
+    "remark": "회수",
+    "recalled": true,
     "groups": {
       "나보타": {
         "by_year": {
           "2026": {
             "contracted": true,
             "contract_date": "2026-05-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-11-30",
             "mbo_q": [
               0,
               2000000,
@@ -67257,7 +67405,7 @@ window.BLOCK_DETAIL = [
               5500000.0
             ],
             "actual_by_month": {},
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {}
@@ -67267,7 +67415,7 @@ window.BLOCK_DETAIL = [
           "2026": {
             "contracted": true,
             "contract_date": "2026-05-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-11-30",
             "mbo_q": [
               0,
               1100000.0,
@@ -67275,7 +67423,7 @@ window.BLOCK_DETAIL = [
               3200000.0
             ],
             "actual_by_month": {},
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {}
@@ -67285,7 +67433,7 @@ window.BLOCK_DETAIL = [
           "2026": {
             "contracted": true,
             "contract_date": "2026-05-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-11-30",
             "mbo_q": [
               0,
               2600000.0,
@@ -67293,7 +67441,7 @@ window.BLOCK_DETAIL = [
               6700000.0
             ],
             "actual_by_month": {},
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {}
@@ -67303,7 +67451,7 @@ window.BLOCK_DETAIL = [
           "2026": {
             "contracted": true,
             "contract_date": "2026-05-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-11-30",
             "mbo_q": [
               0,
               0,
@@ -67311,7 +67459,7 @@ window.BLOCK_DETAIL = [
               0
             ],
             "actual_by_month": {},
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {}
@@ -68420,15 +68568,15 @@ window.BLOCK_DETAIL = [
       2026
     ],
     "months_since_contract": 7,
-    "remark": "",
-    "recalled": false,
+    "remark": "회수",
+    "recalled": true,
     "groups": {
       "나보타": {
         "by_year": {
           "2026": {
             "contracted": true,
             "contract_date": "2026-05-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-11-30",
             "mbo_q": [
               0,
               2000000,
@@ -68436,7 +68584,7 @@ window.BLOCK_DETAIL = [
               4545000.0
             ],
             "actual_by_month": {},
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {}
@@ -68446,7 +68594,7 @@ window.BLOCK_DETAIL = [
           "2026": {
             "contracted": true,
             "contract_date": "2026-05-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-11-30",
             "mbo_q": [
               0,
               4000000,
@@ -68454,7 +68602,7 @@ window.BLOCK_DETAIL = [
               5000000
             ],
             "actual_by_month": {},
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {}
@@ -68464,7 +68612,7 @@ window.BLOCK_DETAIL = [
           "2026": {
             "contracted": true,
             "contract_date": "2026-05-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-11-30",
             "mbo_q": [
               0,
               2000000,
@@ -68472,7 +68620,7 @@ window.BLOCK_DETAIL = [
               3000000
             ],
             "actual_by_month": {},
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {}
@@ -68482,7 +68630,7 @@ window.BLOCK_DETAIL = [
           "2026": {
             "contracted": true,
             "contract_date": "2026-05-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-11-30",
             "mbo_q": [
               0,
               0,
@@ -68490,7 +68638,7 @@ window.BLOCK_DETAIL = [
               0
             ],
             "actual_by_month": {},
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {}
@@ -68749,7 +68897,8 @@ window.BLOCK_DETAIL = [
             "actual_by_month": {
               "2026-05": 11363637.0,
               "2026-06": 10454546.0,
-              "2026-11": 26363637.0
+              "2026-11": 26363637.0,
+              "2026-12": 26363637.0
             },
             "remark": ""
           }
@@ -68757,7 +68906,8 @@ window.BLOCK_DETAIL = [
         "actual_by_month": {
           "2026-05": 11363637.0,
           "2026-06": 10454546.0,
-          "2026-11": 26363637.0
+          "2026-11": 26363637.0,
+          "2026-12": 26363637.0
         }
       },
       "브이올렛": {
@@ -75104,7 +75254,7 @@ window.BLOCK_DETAIL = [
       2026
     ],
     "months_since_contract": 5,
-    "remark": "4",
+    "remark": "",
     "recalled": false,
     "groups": {
       "나보타": {
@@ -75136,7 +75286,7 @@ window.BLOCK_DETAIL = [
               3000000
             ],
             "actual_by_month": {},
-            "remark": "4"
+            "remark": ""
           }
         },
         "actual_by_month": {}
@@ -76796,11 +76946,15 @@ window.BLOCK_DETAIL = [
       },
       "브이올렛": {
         "by_year": {},
-        "actual_by_month": {}
+        "actual_by_month": {
+          "2026-12": 409091.0
+        }
       },
       "필러군": {
         "by_year": {},
-        "actual_by_month": {}
+        "actual_by_month": {
+          "2026-12": 0.0
+        }
       },
       "리프팅실": {
         "by_year": {},
@@ -85604,8 +85758,26 @@ window.BLOCK_DETAIL = [
         "actual_by_month": {}
       },
       "리알로": {
-        "by_year": {},
-        "actual_by_month": {}
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              20000000
+            ],
+            "actual_by_month": {
+              "2026-12": 2700000.0
+            },
+            "remark": ""
+          }
+        },
+        "actual_by_month": {
+          "2026-12": 2700000.0
+        }
       }
     }
   },
@@ -85725,19 +85897,83 @@ window.BLOCK_DETAIL = [
     "recalled": false,
     "groups": {
       "나보타": {
-        "by_year": {},
-        "actual_by_month": {}
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              3500000.0
+            ],
+            "actual_by_month": {
+              "2026-12": 11363637.0
+            },
+            "remark": ""
+          }
+        },
+        "actual_by_month": {
+          "2026-12": 11363637.0
+        }
       },
       "브이올렛": {
-        "by_year": {},
-        "actual_by_month": {}
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              2500000.0
+            ],
+            "actual_by_month": {
+              "2026-12": 3000000.0
+            },
+            "remark": ""
+          }
+        },
+        "actual_by_month": {
+          "2026-12": 3000000.0
+        }
       },
       "필러군": {
-        "by_year": {},
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              5000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
         "actual_by_month": {}
       },
       "리프팅실": {
-        "by_year": {},
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              2500000.0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
         "actual_by_month": {}
       },
       "리알로": {
@@ -86290,15 +86526,15 @@ window.BLOCK_DETAIL = [
       2026
     ],
     "months_since_contract": 4,
-    "remark": "",
-    "recalled": false,
+    "remark": "회수",
+    "recalled": true,
     "groups": {
       "나보타": {
         "by_year": {
           "2026": {
             "contracted": true,
             "contract_date": "2026-08-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-11-30",
             "mbo_q": [
               0,
               0,
@@ -86306,7 +86542,7 @@ window.BLOCK_DETAIL = [
               0
             ],
             "actual_by_month": {},
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {}
@@ -86316,7 +86552,7 @@ window.BLOCK_DETAIL = [
           "2026": {
             "contracted": true,
             "contract_date": "2026-08-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-11-30",
             "mbo_q": [
               2000000,
               2000000,
@@ -86324,7 +86560,7 @@ window.BLOCK_DETAIL = [
               4000000
             ],
             "actual_by_month": {},
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {}
@@ -86334,7 +86570,7 @@ window.BLOCK_DETAIL = [
           "2026": {
             "contracted": true,
             "contract_date": "2026-08-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-11-30",
             "mbo_q": [
               0,
               0,
@@ -86344,7 +86580,7 @@ window.BLOCK_DETAIL = [
             "actual_by_month": {
               "2026-03": 0.0
             },
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {
@@ -86356,7 +86592,7 @@ window.BLOCK_DETAIL = [
           "2026": {
             "contracted": true,
             "contract_date": "2026-08-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-11-30",
             "mbo_q": [
               2000000,
               2000000,
@@ -86367,7 +86603,7 @@ window.BLOCK_DETAIL = [
               "2026-08": 818182.0,
               "2026-09": 545455.0
             },
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {
@@ -86380,7 +86616,7 @@ window.BLOCK_DETAIL = [
           "2026": {
             "contracted": true,
             "contract_date": "2026-08-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-11-30",
             "mbo_q": [
               2000000,
               2000000,
@@ -86388,7 +86624,7 @@ window.BLOCK_DETAIL = [
               4000000
             ],
             "actual_by_month": {},
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {}
@@ -89638,15 +89874,15 @@ window.BLOCK_DETAIL = [
       2026
     ],
     "months_since_contract": 2,
-    "remark": "",
-    "recalled": false,
+    "remark": "회수",
+    "recalled": true,
     "groups": {
       "나보타": {
         "by_year": {
           "2026": {
             "contracted": true,
             "contract_date": "2026-10-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-11-30",
             "mbo_q": [
               5000000,
               5000000,
@@ -89655,16 +89891,14 @@ window.BLOCK_DETAIL = [
             ],
             "actual_by_month": {
               "2026-10": 11363637.0,
-              "2026-11": 19090910.0,
-              "2026-12": 27272727.0
+              "2026-11": 19090910.0
             },
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {
           "2026-10": 11363637.0,
-          "2026-11": 19090910.0,
-          "2026-12": 27272727.0
+          "2026-11": 19090910.0
         }
       },
       "브이올렛": {
@@ -89672,7 +89906,7 @@ window.BLOCK_DETAIL = [
           "2026": {
             "contracted": true,
             "contract_date": "2026-10-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-11-30",
             "mbo_q": [
               5000000,
               5000000,
@@ -89680,7 +89914,7 @@ window.BLOCK_DETAIL = [
               5000000
             ],
             "actual_by_month": {},
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {}
@@ -89690,7 +89924,7 @@ window.BLOCK_DETAIL = [
           "2026": {
             "contracted": true,
             "contract_date": "2026-10-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-11-30",
             "mbo_q": [
               1500000.0,
               1500000.0,
@@ -89700,7 +89934,7 @@ window.BLOCK_DETAIL = [
             "actual_by_month": {
               "2026-10": 1300000.0
             },
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {
@@ -89712,7 +89946,7 @@ window.BLOCK_DETAIL = [
           "2026": {
             "contracted": true,
             "contract_date": "2026-10-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-11-30",
             "mbo_q": [
               5000000,
               5000000,
@@ -89720,7 +89954,7 @@ window.BLOCK_DETAIL = [
               5000000
             ],
             "actual_by_month": {},
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {}
@@ -89730,7 +89964,7 @@ window.BLOCK_DETAIL = [
           "2026": {
             "contracted": true,
             "contract_date": "2026-10-01",
-            "end_date": "2026-12-31",
+            "end_date": "2026-11-30",
             "mbo_q": [
               5000000,
               5000000,
@@ -89738,7 +89972,7 @@ window.BLOCK_DETAIL = [
               5000000
             ],
             "actual_by_month": {},
-            "remark": ""
+            "remark": "회수"
           }
         },
         "actual_by_month": {}
@@ -92109,13 +92343,15 @@ window.BLOCK_DETAIL = [
               1000000
             ],
             "actual_by_month": {
-              "2026-10": 1090909.0
+              "2026-10": 1090909.0,
+              "2026-12": 909091.0
             },
             "remark": ""
           }
         },
         "actual_by_month": {
-          "2026-10": 1090909.0
+          "2026-10": 1090909.0,
+          "2026-12": 909091.0
         }
       },
       "리알로": {
@@ -92582,11 +92818,15 @@ window.BLOCK_DETAIL = [
               2000000,
               2000000
             ],
-            "actual_by_month": {},
+            "actual_by_month": {
+              "2026-12": 0.0
+            },
             "remark": ""
           }
         },
-        "actual_by_month": {}
+        "actual_by_month": {
+          "2026-12": 0.0
+        }
       }
     }
   },
@@ -95262,11 +95502,15 @@ window.BLOCK_DETAIL = [
               2000000,
               3000000
             ],
-            "actual_by_month": {},
+            "actual_by_month": {
+              "2026-12": 0.0
+            },
             "remark": ""
           }
         },
-        "actual_by_month": {}
+        "actual_by_month": {
+          "2026-12": 0.0
+        }
       }
     }
   },
@@ -100469,7 +100713,8 @@ window.BLOCK_DETAIL = [
         "actual_by_month": {
           "2026-05": 11363637.0,
           "2026-06": 10454546.0,
-          "2026-11": 26363637.0
+          "2026-11": 26363637.0,
+          "2026-12": 26363637.0
         }
       },
       "브이올렛": {
@@ -100512,9 +100757,2847 @@ window.BLOCK_DETAIL = [
         }
       }
     }
+  },
+  {
+    "manager": "팀메디칼",
+    "manager_biz": 8443300053,
+    "manager_contract_years": [
+      2025,
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "손창민",
+    "name": "뷰티드1.0의원",
+    "biz": 8621403101,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              2000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "브이올렛": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              1000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              4000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리프팅실": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              1000000
+            ],
+            "actual_by_month": {
+              "2026-12": 1090909.0
+            },
+            "remark": ""
+          }
+        },
+        "actual_by_month": {
+          "2026-12": 1090909.0
+        }
+      },
+      "리알로": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              1000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      }
+    }
+  },
+  {
+    "manager": "루미엠",
+    "manager_biz": 4822002514,
+    "manager_contract_years": [
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "김태훈",
+    "name": "홍대리베리의원",
+    "biz": 7602302297,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              3000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "브이올렛": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              3000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              6000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리프팅실": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              2000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              4000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      }
+    }
+  },
+  {
+    "manager": "메디빌더",
+    "manager_biz": "메디빌더",
+    "manager_contract_years": [
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "김태훈",
+    "name": "오블리브서울 오리진",
+    "biz": 4572300938,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "브이올렛": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              20000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리프팅실": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              15000000
+            ],
+            "actual_by_month": {
+              "2026-12": 0.0
+            },
+            "remark": ""
+          }
+        },
+        "actual_by_month": {
+          "2026-12": 0.0
+        }
+      }
+    }
+  },
+  {
+    "manager": "하오지오컴퍼니",
+    "manager_biz": 4896700278,
+    "manager_contract_years": [
+      2025,
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "김태훈",
+    "name": "빛이난다의원",
+    "biz": 8121901175,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "브이올렛": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              3000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리프팅실": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              2700000.0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      }
+    }
+  },
+  {
+    "manager": "하오지오컴퍼니",
+    "manager_biz": 4896700278,
+    "manager_contract_years": [
+      2025,
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "김태훈",
+    "name": "플로레의원",
+    "biz": 2011639846,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              3300000.0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "브이올렛": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              1000000
+            ],
+            "actual_by_month": {
+              "2026-12": 2200000.0
+            },
+            "remark": ""
+          }
+        },
+        "actual_by_month": {
+          "2026-12": 2200000.0
+        }
+      },
+      "리프팅실": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      }
+    }
+  },
+  {
+    "manager": "메디빌더",
+    "manager_biz": "메디빌더",
+    "manager_contract_years": [
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "박기주",
+    "name": "르샤인의원",
+    "biz": 8924900785,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "브이올렛": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              15000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리프팅실": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              15000000
+            ],
+            "actual_by_month": {
+              "2026-12": 0.0
+            },
+            "remark": ""
+          }
+        },
+        "actual_by_month": {
+          "2026-12": 0.0
+        }
+      }
+    }
+  },
+  {
+    "manager": "메디빌더",
+    "manager_biz": "메디빌더",
+    "manager_contract_years": [
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "박기주",
+    "name": "온리프의원",
+    "biz": 3710203602,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "브이올렛": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              150000000
+            ],
+            "actual_by_month": {
+              "2026-12": 30000000.0
+            },
+            "remark": ""
+          }
+        },
+        "actual_by_month": {
+          "2026-12": 30000000.0
+        }
+      },
+      "리프팅실": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              20000000
+            ],
+            "actual_by_month": {
+              "2026-12": 4500000.0
+            },
+            "remark": ""
+          }
+        },
+        "actual_by_month": {
+          "2026-12": 4500000.0
+        }
+      }
+    }
+  },
+  {
+    "manager": "하오지오컴퍼니",
+    "manager_biz": 4896700278,
+    "manager_contract_years": [
+      2025,
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "박기주",
+    "name": "뮤즈의원(역삼)",
+    "biz": 2200971102,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "브이올렛": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "리프팅실": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              5000000
+            ],
+            "actual_by_month": {
+              "2026-12": 0.0
+            },
+            "remark": ""
+          }
+        },
+        "actual_by_month": {
+          "2026-12": 0.0
+        }
+      }
+    }
+  },
+  {
+    "manager": "하오지오컴퍼니",
+    "manager_biz": 4896700278,
+    "manager_contract_years": [
+      2025,
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "박기주",
+    "name": "비씨아이성형외과의원",
+    "biz": 2110948965,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              3500000.0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "브이올렛": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              1000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              5000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리프팅실": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              2000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              3000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      }
+    }
+  },
+  {
+    "manager": "하오지오컴퍼니",
+    "manager_biz": 4896700278,
+    "manager_contract_years": [
+      2025,
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "박기주",
+    "name": "아비크의원",
+    "biz": 4625800820,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              5000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "브이올렛": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              2000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              4000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리프팅실": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              2000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              3000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      }
+    }
+  },
+  {
+    "manager": "하오지오컴퍼니",
+    "manager_biz": 4896700278,
+    "manager_contract_years": [
+      2025,
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "박기주",
+    "name": "아이엔지성형외과",
+    "biz": 2200933001,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {},
+        "actual_by_month": {
+          "2023-02": 38181818.0,
+          "2023-03": 42272728.0,
+          "2023-04": 42272727.0,
+          "2023-05": 57272727.0,
+          "2023-06": 38181818.0,
+          "2023-07": 57272727.0,
+          "2023-08": 76363636.0,
+          "2023-09": 95454546.0,
+          "2023-10": 95454546.0,
+          "2023-11": 1454546.0,
+          "2023-12": 67181818.0,
+          "2024-01": 795454.0,
+          "2024-02": 4545454.0,
+          "2024-03": 21363637.0,
+          "2024-04": 111363636.0,
+          "2024-05": 73636364.0
+        }
+      },
+      "브이올렛": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "리프팅실": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              3000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      }
+    }
+  },
+  {
+    "manager": "하오지오컴퍼니",
+    "manager_biz": 4896700278,
+    "manager_contract_years": [
+      2025,
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "박기주",
+    "name": "엔씨성형외과",
+    "biz": 2200984005,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              3500000.0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "브이올렛": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              1000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              5000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리프팅실": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              3000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              3000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      }
+    }
+  },
+  {
+    "manager": "하오지오컴퍼니",
+    "manager_biz": 4896700278,
+    "manager_contract_years": [
+      2025,
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "박기주",
+    "name": "예쁜브이라인의원",
+    "biz": 4810403451,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              3000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "브이올렛": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              2000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              5000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리프팅실": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              2000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              3000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      }
+    }
+  },
+  {
+    "manager": "하오지오컴퍼니",
+    "manager_biz": 4896700278,
+    "manager_contract_years": [
+      2025,
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "박기주",
+    "name": "포르테의원",
+    "biz": 4082293253,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              3000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "브이올렛": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              2000000
+            ],
+            "actual_by_month": {
+              "2026-12": 409091.0
+            },
+            "remark": ""
+          }
+        },
+        "actual_by_month": {
+          "2026-12": 409091.0
+        }
+      },
+      "필러군": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              5000000
+            ],
+            "actual_by_month": {
+              "2026-12": 0.0
+            },
+            "remark": ""
+          }
+        },
+        "actual_by_month": {
+          "2026-12": 0.0
+        }
+      },
+      "리프팅실": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              2000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {},
+        "actual_by_month": {}
+      }
+    }
+  },
+  {
+    "manager": "메디빌더",
+    "manager_biz": "메디빌더",
+    "manager_contract_years": [
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "이상준",
+    "name": "오블리브송도",
+    "biz": 5066003455,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "브이올렛": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              15000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리프팅실": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              15000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      }
+    }
+  },
+  {
+    "manager": "메디빌더",
+    "manager_biz": "메디빌더",
+    "manager_contract_years": [
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "홍원의",
+    "name": "우유빛의원",
+    "biz": 4503700837,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "브이올렛": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              20000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리프팅실": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              15000000
+            ],
+            "actual_by_month": {
+              "2026-12": 0.0
+            },
+            "remark": ""
+          }
+        },
+        "actual_by_month": {
+          "2026-12": 0.0
+        }
+      }
+    }
+  },
+  {
+    "manager": "하오지오컴퍼니",
+    "manager_biz": 4896700278,
+    "manager_contract_years": [
+      2025,
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "홍원의",
+    "name": "오케이의원",
+    "biz": 2050719160,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "브이올렛": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리프팅실": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {},
+        "actual_by_month": {}
+      }
+    }
+  },
+  {
+    "manager": "(주)리젠플러스",
+    "manager_biz": "(주)리젠플러스",
+    "manager_contract_years": [
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "송진영",
+    "name": "서울엔피부과의원",
+    "biz": 1581201505,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "브이올렛": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "리프팅실": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              3000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      }
+    }
+  },
+  {
+    "manager": "바모스",
+    "manager_biz": 8830203726,
+    "manager_contract_years": [
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "송진영",
+    "name": "다미온의원",
+    "biz": 6063279043,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              3000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "브이올렛": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              2000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              4000000
+            ],
+            "actual_by_month": {
+              "2026-12": 0.0
+            },
+            "remark": ""
+          }
+        },
+        "actual_by_month": {
+          "2026-12": 0.0
+        }
+      },
+      "리프팅실": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              6000000
+            ],
+            "actual_by_month": {
+              "2026-12": 0.0
+            },
+            "remark": ""
+          }
+        },
+        "actual_by_month": {
+          "2026-12": 0.0
+        }
+      }
+    }
+  },
+  {
+    "manager": "반타바이오",
+    "manager_biz": 6424701429,
+    "manager_contract_years": [
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "송진영",
+    "name": "올댓라인의원",
+    "biz": 6375600866,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "브이올렛": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              7000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리프팅실": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              1000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              9000000
+            ],
+            "actual_by_month": {
+              "2026-12": 9000000.0
+            },
+            "remark": ""
+          }
+        },
+        "actual_by_month": {
+          "2026-12": 9000000.0
+        }
+      }
+    }
+  },
+  {
+    "manager": "이음메디칼",
+    "manager_biz": 2211517311,
+    "manager_contract_years": [
+      2025,
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "송진영",
+    "name": "유케이성형외과",
+    "biz": 6696600329,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              5000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "브이올렛": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              2000000
+            ],
+            "actual_by_month": {
+              "2026-12": 0.0
+            },
+            "remark": ""
+          }
+        },
+        "actual_by_month": {
+          "2026-12": 0.0
+        }
+      },
+      "리프팅실": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              5000000
+            ],
+            "actual_by_month": {
+              "2026-12": 0.0
+            },
+            "remark": ""
+          }
+        },
+        "actual_by_month": {
+          "2026-12": 0.0
+        }
+      }
+    }
+  },
+  {
+    "manager": "찐메디",
+    "manager_biz": 5990902985,
+    "manager_contract_years": [
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "송진영",
+    "name": "백의원",
+    "biz": 3629201810,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              15000000
+            ],
+            "actual_by_month": {
+              "2026-12": 27272728.0
+            },
+            "remark": ""
+          }
+        },
+        "actual_by_month": {
+          "2026-12": 27272728.0
+        }
+      },
+      "브이올렛": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              3000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리프팅실": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              2000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      }
+    }
+  },
+  {
+    "manager": "청담헬스케어",
+    "manager_biz": 1828602416,
+    "manager_contract_years": [
+      2025,
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "손창민",
+    "name": "더리프트의원",
+    "biz": 4102848001,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              2000000
+            ],
+            "actual_by_month": {
+              "2026-12": 27272728.0
+            },
+            "remark": ""
+          }
+        },
+        "actual_by_month": {
+          "2026-12": 27272728.0
+        }
+      },
+      "브이올렛": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              1000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              4000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리프팅실": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              1000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              2000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      }
+    }
+  },
+  {
+    "manager": "팀메디칼",
+    "manager_biz": 8443300053,
+    "manager_contract_years": [
+      2025,
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "손창민",
+    "name": "베스트가정의학과의원",
+    "biz": 4103140047,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "브이올렛": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              1000000
+            ],
+            "actual_by_month": {
+              "2026-12": 0.0
+            },
+            "remark": ""
+          }
+        },
+        "actual_by_month": {
+          "2026-12": 0.0
+        }
+      },
+      "리프팅실": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              500000.0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              500000.0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      }
+    }
+  },
+  {
+    "manager": "트로스트바이오",
+    "manager_biz": 2968102476,
+    "manager_contract_years": [
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "이도현",
+    "name": "유앤아이의원 과천",
+    "biz": 3402801745,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "브이올렛": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "리프팅실": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              3000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      }
+    }
+  },
+  {
+    "manager": "찐메디",
+    "manager_biz": 5990902985,
+    "manager_contract_years": [
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "이상직",
+    "name": "석연합의원",
+    "biz": 8050203949,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              10000000
+            ],
+            "actual_by_month": {
+              "2026-12": 11363637.0
+            },
+            "remark": ""
+          }
+        },
+        "actual_by_month": {
+          "2026-12": 11363637.0
+        }
+      },
+      "브이올렛": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              2000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리프팅실": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              4000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      }
+    }
+  },
+  {
+    "manager": "반타바이오",
+    "manager_biz": 6424701429,
+    "manager_contract_years": [
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "전우찬",
+    "name": "오네토셀슬림의원",
+    "biz": 2414601175,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              1000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "브이올렛": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              1000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              2000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리프팅실": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              1000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              3000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      }
+    }
+  },
+  {
+    "manager": "반타바이오",
+    "manager_biz": 6424701429,
+    "manager_contract_years": [
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "전우찬",
+    "name": "파란성형외과",
+    "biz": 2111054522,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              2000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "브이올렛": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              1000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리프팅실": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              1000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              3000000
+            ],
+            "actual_by_month": {
+              "2026-12": 0.0
+            },
+            "remark": ""
+          }
+        },
+        "actual_by_month": {
+          "2026-12": 0.0
+        }
+      }
+    }
+  },
+  {
+    "manager": "하오지오컴퍼니",
+    "manager_biz": 4896700278,
+    "manager_contract_years": [
+      2025,
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "전우찬",
+    "name": "연세이앤비성형외과",
+    "biz": 2110947141,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "브이올렛": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리프팅실": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {},
+        "actual_by_month": {}
+      }
+    }
+  },
+  {
+    "manager": "㈜유안메디",
+    "manager_biz": 6728603000,
+    "manager_contract_years": [
+      2026
+    ],
+    "team": "담당자 전체",
+    "rep": "전지원",
+    "name": "연세라미슈의원",
+    "biz": 8462002305,
+    "contract_date": "2026-12-01",
+    "client_contract_years": [
+      2026
+    ],
+    "months_since_contract": 0,
+    "remark": "",
+    "recalled": false,
+    "groups": {
+      "나보타": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "브이올렛": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "필러군": {
+        "by_year": {
+          "2026": {
+            "contracted": true,
+            "contract_date": "2026-12-01",
+            "end_date": "2026-12-31",
+            "mbo_q": [
+              0,
+              0,
+              0,
+              1000000
+            ],
+            "actual_by_month": {},
+            "remark": ""
+          }
+        },
+        "actual_by_month": {}
+      },
+      "리프팅실": {
+        "by_year": {},
+        "actual_by_month": {}
+      },
+      "리알로": {
+        "by_year": {},
+        "actual_by_month": {}
+      }
+    }
   }
 ];
 window.COMPANY_INFO = {
+  "(주)리젠플러스": {
+    "name": "(주)리젠플러스",
+    "years": [
+      2026
+    ],
+    "block_rep": "송진영"
+  },
+  "메디빌더": {
+    "name": "메디빌더",
+    "years": [
+      2026
+    ],
+    "block_rep": "유재준"
+  },
   "메디링크랩": {
     "name": "메디링크랩",
     "years": [
@@ -100820,8 +103903,8 @@ window.BLOCK_META = {
     "2026-11",
     "2026-12"
   ],
-  "generated_at": "2026-12-22 08:46",
-  "latest_sales_date": "2026-12-21"
+  "generated_at": "2026-12-23 08:40",
+  "latest_sales_date": "2026-12-22"
 };
 window.TEAM_MEMBERS = {
   "RPM1팀": [
