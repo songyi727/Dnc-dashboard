@@ -103469,11 +103469,15 @@ window.BLOCK_DETAIL = [
               3200000.0,
               0
             ],
-            "actual_by_month": {},
+            "actual_by_month": {
+              "2026-12": 15909091.0
+            },
             "remark": ""
           }
         },
-        "actual_by_month": {}
+        "actual_by_month": {
+          "2026-12": 15909091.0
+        }
       },
       "브이올렛": {
         "by_year": {
@@ -103910,8 +103914,8 @@ window.BLOCK_META = {
     "2026-11",
     "2026-12"
   ],
-  "generated_at": "2026-12-24 08:28",
-  "latest_sales_date": "2026-12-23"
+  "generated_at": "2026-12-28 08:51",
+  "latest_sales_date": "2026-12-24"
 };
 window.TEAM_MEMBERS = {
   "RPM1팀": [
