@@ -103922,7 +103922,7 @@ window.BLOCK_META = {
     "2026-11",
     "2026-12"
   ],
-  "generated_at": "2026-12-29 08:40",
+  "generated_at": "2026-12-31 08:38",
   "latest_sales_date": "2026-12-28"
 };
 window.TEAM_MEMBERS = {
