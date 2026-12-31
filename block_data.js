@@ -49140,7 +49140,9 @@ window.BLOCK_DETAIL = [
       },
       "리알로": {
         "by_year": {},
-        "actual_by_month": {}
+        "actual_by_month": {
+          "2026-12": 0.0
+        }
       }
     }
   },
@@ -53155,7 +53157,9 @@ window.BLOCK_DETAIL = [
       },
       "리알로": {
         "by_year": {},
-        "actual_by_month": {}
+        "actual_by_month": {
+          "2026-12": 0.0
+        }
       }
     }
   },
@@ -54373,11 +54377,15 @@ window.BLOCK_DETAIL = [
               0,
               3000000
             ],
-            "actual_by_month": {},
+            "actual_by_month": {
+              "2026-12": 0.0
+            },
             "remark": ""
           }
         },
-        "actual_by_month": {}
+        "actual_by_month": {
+          "2026-12": 0.0
+        }
       }
     }
   },
@@ -75096,7 +75104,7 @@ window.BLOCK_DETAIL = [
               "2026-08": 2400000.0,
               "2026-09": 4800000.0,
               "2026-10": 2400000.0,
-              "2026-12": 2400000.0
+              "2026-12": 5700000.0
             },
             "remark": ""
           }
@@ -75105,7 +75113,7 @@ window.BLOCK_DETAIL = [
           "2026-08": 2400000.0,
           "2026-09": 4800000.0,
           "2026-10": 2400000.0,
-          "2026-12": 2400000.0
+          "2026-12": 5700000.0
         }
       },
       "리프팅실": {
@@ -97914,11 +97922,15 @@ window.BLOCK_DETAIL = [
               1000000,
               1000000
             ],
-            "actual_by_month": {},
+            "actual_by_month": {
+              "2026-12": 0.0
+            },
             "remark": ""
           }
         },
-        "actual_by_month": {}
+        "actual_by_month": {
+          "2026-12": 0.0
+        }
       }
     }
   },
@@ -101207,11 +101219,15 @@ window.BLOCK_DETAIL = [
               0,
               2700000.0
             ],
-            "actual_by_month": {},
+            "actual_by_month": {
+              "2026-12": 0.0
+            },
             "remark": ""
           }
         },
-        "actual_by_month": {}
+        "actual_by_month": {
+          "2026-12": 0.0
+        }
       }
     }
   },
@@ -102417,11 +102433,15 @@ window.BLOCK_DETAIL = [
               0,
               3000000
             ],
-            "actual_by_month": {},
+            "actual_by_month": {
+              "2026-12": 0.0
+            },
             "remark": ""
           }
         },
-        "actual_by_month": {}
+        "actual_by_month": {
+          "2026-12": 0.0
+        }
       }
     }
   },
@@ -103138,11 +103158,15 @@ window.BLOCK_DETAIL = [
               0,
               3000000
             ],
-            "actual_by_month": {},
+            "actual_by_month": {
+              "2026-12": 0.0
+            },
             "remark": ""
           }
         },
-        "actual_by_month": {}
+        "actual_by_month": {
+          "2026-12": 0.0
+        }
       }
     }
   },
@@ -103960,8 +103984,8 @@ window.BLOCK_META = {
     "2026-11",
     "2026-12"
   ],
-  "generated_at": "2026-12-31 08:53",
-  "latest_sales_date": "2026-12-30"
+  "generated_at": "2026-12-31 16:08",
+  "latest_sales_date": "2026-12-31"
 };
 window.TEAM_MEMBERS = {
   "RPM1팀": [
